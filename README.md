@@ -52,14 +52,6 @@ Built an AI-powered assistant that answers employee questions using company HR p
 
 [![View PeoplePilot](https://img.shields.io/badge/View_Repository-PeoplePilot-181717?style=flat-square&logo=github)](https://github.com/ashwiththota/PeoplePilot)
 
-### 📊 GitHub Activity
-
-<p>
-  <img src="https://github-readme-stats.vercel.app/api?username=ashwiththota&show_icons=true&hide_border=true&theme=transparent" alt="Ashwith's GitHub statistics" />
-</p>
-<p>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ashwiththota&layout=compact&hide_border=true&theme=transparent" alt="Most used languages in public GitHub repositories" />
-</p>
 
 ---
 
