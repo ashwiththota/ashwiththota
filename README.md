@@ -1,58 +1,31 @@
-<h1 align="center">Hi, I'm Ashwith Thota 👋</h1>
+![Ashwith Thota — Backend Engineering and AI Security](./assets/header.svg)
 
-<h3 align="center">Aspiring Software Developer | Python & Generative AI Enthusiast</h3>
+[LinkedIn](https://www.linkedin.com/in/thota-ashwith-64b108359/) · [LeetCode](https://leetcode.com/u/Chinkuashwith/) · [All repositories](https://github.com/ashwiththota?tab=repositories)
 
-<p align="center">
-  <a href="https://github.com/ashwiththota">
-    <img src="https://img.shields.io/badge/GitHub-ashwiththota-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub profile" />
-  </a>
-  <a href="https://github.com/ashwiththota/PeoplePilot">
-    <img src="https://img.shields.io/badge/Featured_Project-PeoplePilot-2F80ED?style=for-the-badge&logo=github&logoColor=white" alt="PeoplePilot repository" />
-  </a>
-</p>
+I’m studying Electronics and Communication Engineering at **NIT Agartala** (B.Tech, 2028). I build REST APIs and AI applications. I’m especially interested in how an AI assistant decides which information it can use and what it should keep private.
 
----
+## Selected projects
 
-### 👨‍💻 About Me
+### [PeoplePilot](https://github.com/ashwiththota/PeoplePilot) · HR policy assistant
 
-I'm an engineering student interested in software development, AI, and building practical applications. I enjoy learning new technologies and applying them to real-world projects.
+Employees can ask questions in plain language. PeoplePilot retrieves relevant passages from company policies before generating an answer. I added checks for prompt injection and sensitive data, then used LangSmith to evaluate whether answers were correct and supported by the retrieved text. The project scored **89%** in that evaluation.
 
-- 🔭 Built **[PeoplePilot](https://github.com/ashwiththota/PeoplePilot)**, an AI-powered HR policy assistant.
-- 🌱 Currently exploring **Generative AI, RAG, and backend development**.
-- 🎯 Open to **software development and AI/ML internship opportunities**.
-- 💡 Interested in writing better code and learning through hands-on projects.
+`Python` `LangChain` `Qdrant` `Groq` `LangSmith`
 
-### 🛠️ Tech Stack
+### [Vivekananda Library](https://github.com/ashwiththota/vivekananda-library-frontend) · Community library platform
 
-**Programming & Developer Tools**
+I built a searchable catalogue for a community library in Naleshwar, Telangana. Readers can find books by title or browse by category. I also built the [REST API](https://github.com/ashwiththota/vivekananda-library-frontend/tree/main/backend) for book listings and membership registration.
 
-<p>
-  <img src="https://skillicons.dev/icons?i=python,git,github,docker,vscode&perline=5" alt="Python, Git, GitHub, Docker and Visual Studio Code" />
-</p>
+`JavaScript` `Node.js` `Express` `PostgreSQL`
 
-**AI, Frameworks & Data Tools**
+### [HostelGrid++](https://github.com/ashwiththota/hostalgrid-plus-plus) · Energy management simulator
 
-<p>
-  <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white" alt="LangChain" />
-  <img src="https://img.shields.io/badge/LangGraph-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white" alt="LangGraph" />
-  <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" alt="Streamlit" />
-  <img src="https://img.shields.io/badge/Qdrant-DC244C?style=for-the-badge&logo=qdrant&logoColor=white" alt="Qdrant" />
-  <img src="https://img.shields.io/badge/RAG-Generative_AI-3776AB?style=for-the-badge" alt="Retrieval-Augmented Generation" />
-  <img src="https://img.shields.io/badge/Groq-LLM_Inference-F55036?style=for-the-badge" alt="Groq" />
-  <img src="https://img.shields.io/badge/LangSmith-Evaluation-1C3C3C?style=for-the-badge" alt="LangSmith" />
-</p>
+How much energy can a hostel save while keeping students comfortable? In this simulation, an agent manages power use and receives feedback on cost, emissions, fairness and student complaints.
 
-### 🚀 Featured Project
+`Python` `Reinforcement learning` `Docker`
 
-#### 🤖 [PeoplePilot — AI-Powered HR Policy Assistant](https://github.com/ashwiththota/PeoplePilot)
+## Beyond the code
 
-Built an AI-powered assistant that answers employee questions using company HR policy documents. It uses retrieval-augmented generation with LangChain and Qdrant to find relevant information, and includes Streamlit chat, input/output guardrails, and LangSmith evaluation.
-
-**Tech:** Python · LangChain · LangGraph · Qdrant Cloud · Streamlit · Groq · Docker
-
-[![View PeoplePilot](https://img.shields.io/badge/View_Repository-PeoplePilot-181717?style=flat-square&logo=github)](https://github.com/ashwiththota/PeoplePilot)
-
-
----
-
-<p align="center"><i>Learning, building, and improving one project at a time.</i></p>
+- **Meta Hackathon finalist** · April 2026
+- **IBM** · Retrieval-Augmented Generation (RAG) certification
+- **Kabaddi** · Captained my team to gold at NIT Agartala and earned bronze at the All India Inter-NIT meet.
